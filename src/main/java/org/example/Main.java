@@ -25,7 +25,7 @@ public class Main {
 
                     System.out.print("Введите пароль: ");
                     int password = Integer.parseInt(Scanner.nextLine());
-                    User.login(login, password);
+                    User.login(login, password);z
 
                    if (User.YesOrNo == 1) {
                        System.out.println("lol");
